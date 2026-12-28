@@ -14,7 +14,7 @@ AI Agent Developer based in Shanghai, focused on turning LLM capabilities into r
 #### Selected Public Projects
 | Project | Description | Stack |
 | --- | --- | --- |
-| [VentureGraph](https://github.com/superlinjingxiang/VentureGraph) | LangGraph hierarchical multi-agent control plane — executive orchestration, HITL approvals, pluggable adapters & zero-API-key MCP mode (MIT) | Python · LangGraph · MCP |
+| [AgentTeamGraph](https://github.com/superlinjingxiang/AgentTeamGraph) | LangGraph hierarchical multi-agent control plane — executive orchestration, HITL approvals, pluggable adapters & zero-API-key MCP mode (MIT) | Python · LangGraph · MCP |
 | [AgentGitCheck](https://github.com/superlinjingxiang/AgentGitCheck) | Local agent that reads Git commits and diffs to summarize changes and flag latent risks | Python |
 | [AiTestAutomation](https://github.com/superlinjingxiang/AiTestAutomation) | Automation framework skeleton for testing Electron-based LLM chat applications | Python · Playwright |
 | [MultipleAgentHelper](https://github.com/superlinjingxiang/MultipleAgentHelper) | Multi-agent helper project | Python |
@@ -41,7 +41,7 @@ AI Agent Developer based in Shanghai, focused on turning LLM capabilities into r
 #### 公开项目精选
 | 项目 | 简介 | 技术栈 |
 | --- | --- | --- |
-| [VentureGraph](https://github.com/superlinjingxiang/VentureGraph) | 基于 LangGraph 的分层多智能体控制面，支持顶层编排、HITL 人工审批、可插拔执行适配器与零 API Key MCP 模式（MIT） | Python · LangGraph · MCP |
+| [AgentTeamGraph](https://github.com/superlinjingxiang/AgentTeamGraph) | 基于 LangGraph 的分层多智能体控制面，支持顶层编排、HITL 人工审批、可插拔执行适配器与零 API Key MCP 模式（MIT） | Python · LangGraph · MCP |
 | [AgentGitCheck](https://github.com/superlinjingxiang/AgentGitCheck) | 本地运行的 Git 审查 Agent，自动读取提交记录与代码变更并识别潜在风险 | Python |
 | [AiTestAutomation](https://github.com/superlinjingxiang/AiTestAutomation) | 面向 Electron 大模型聊天应用的 Python Playwright 自动化测试框架骨架 | Python · Playwright |
 | [MultipleAgentHelper](https://github.com/superlinjingxiang/MultipleAgentHelper) | 多智能体协作辅助项目 | Python |
